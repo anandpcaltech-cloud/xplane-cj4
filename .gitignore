@@ -1,0 +1,9 @@
+/build*/
+/SDK/
+*.xpl
+compile_commands.json
+.vscode/
+.idea/
+.DS_Store
+# Manuals are copyrighted by their publishers and must never be committed.
+*.pdf

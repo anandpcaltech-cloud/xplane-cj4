@@ -1,0 +1,7 @@
+Checks: >
+  -*,bugprone-*,cppcoreguidelines-init-variables,cppcoreguidelines-slicing,
+  cppcoreguidelines-pro-type-cstyle-cast,modernize-use-nullptr,modernize-use-override,
+  modernize-loop-convert,performance-*,readability-container-size-empty,
+  -bugprone-easily-swappable-parameters,-bugprone-narrowing-conversions,-performance-enum-size
+WarningsAsErrors: ''
+HeaderFilterRegex: '(core|plugin)/'
